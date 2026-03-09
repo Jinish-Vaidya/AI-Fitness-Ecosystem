@@ -35,11 +35,13 @@ Features:
 
 # Application Preview
 
-Activity Dashboard:
+**Activity Dashboard:**
 ![Activity](images/ActivityServicePage.png)
 
-AI Insights:
+
+**AI Insights:**
 ![AI Recommendations](images/AIRecommendations.png)
 
-Login Page:
+
+**Login Page:**
 ![Login](images/LoginPage.png)
