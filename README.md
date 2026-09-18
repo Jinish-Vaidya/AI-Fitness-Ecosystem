@@ -5,8 +5,6 @@ An **AI-driven microservices backend platform** that tracks user fitness activit
 Built backend architecture including Microservice, AI Integration, and Secure API Gateway.
 
 # System Architecture
-![Architecture](images/SystemArchitecture.png)
-
 The platform consists of independent services:
 
 **User Service**
